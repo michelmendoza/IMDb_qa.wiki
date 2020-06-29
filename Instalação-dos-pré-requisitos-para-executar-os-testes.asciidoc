@@ -1,0 +1,67 @@
+# Instalação do Ruby  
+
+Digite no terminal os comandos abaixo:
+
+----
+$ sudo apt-get update
+
+----
+
+----
+$ sudo apt-get install ruby-full
+
+----
+
+----
+$ sudo apt-get install libssl-dev
+----
+
+
+2 - Para confirmar a instalação digite no terminal:
+Ruby -v
+Capybara
+1 - Digite no terminal os comandos abaixo:
+sudo apt-get update -y
+sudo apt-get install -y ruby-capybara
+Cucumber
+1 - Digite no terminal os comandos abaixo:
+sudo apt-get update -y
+sudo apt-get install -y cucumber
+
+2 - Para confirmar a instalação digite no terminal:
+cucumber --version
+
+
+Rspec
+1 - Digite no terminal os comandos abaixo:
+
+sudo apt-get update -y
+sudo apt-get install -y ruby-rspec
+
+2 - Para confirmar a instalação digite no terminal:
+
+rspec -v
+Bundle
+1 - Digite no terminal os comandos abaixo:
+sudo gem install bundler
+
+2 - Para confirmar a instalação digite no terminal:
+
+bundle -v
+Rbenv
+1 - Digite no terminal os comandos abaixo:
+
+sudo apt install rbenv
+rbenv rehash
+
+2 - Para confirmar a instalação digite no terminal:
+
+rbenv
+Install Gems 
+1 - Digite no terminal os comandos abaixo:
+gem install bundler cucumber
+gem install pry 
+
+Gem Report
+1 - Digite no terminal os comandos abaixo:
+gem install report_builder
