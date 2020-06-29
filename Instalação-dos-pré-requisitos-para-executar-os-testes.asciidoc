@@ -16,52 +16,72 @@ $ sudo apt-get install ruby-full
 $ sudo apt-get install libssl-dev
 ----
 
+Para confirmar a instalação digite no terminal:
 
-2 - Para confirmar a instalação digite no terminal:
-Ruby -v
-Capybara
-1 - Digite no terminal os comandos abaixo:
-sudo apt-get update -y
-sudo apt-get install -y ruby-capybara
-Cucumber
-1 - Digite no terminal os comandos abaixo:
-sudo apt-get update -y
-sudo apt-get install -y cucumber
-
-2 - Para confirmar a instalação digite no terminal:
-cucumber --version
+----
+$ ruby -v
+----
 
 
-Rspec
-1 - Digite no terminal os comandos abaixo:
+#Capybara
 
-sudo apt-get update -y
-sudo apt-get install -y ruby-rspec
+Digite no terminal os comandos abaixo:
 
-2 - Para confirmar a instalação digite no terminal:
+$ sudo apt-get update -y
+$ sudo apt-get install -y ruby-capybara
 
-rspec -v
-Bundle
-1 - Digite no terminal os comandos abaixo:
-sudo gem install bundler
+#Cucumber
 
-2 - Para confirmar a instalação digite no terminal:
+Digite no terminal os comandos abaixo:
 
-bundle -v
-Rbenv
-1 - Digite no terminal os comandos abaixo:
+$ sudo apt-get update -y
+$ sudo apt-get install -y cucumber
 
-sudo apt install rbenv
-rbenv rehash
+Para confirmar a instalação digite no terminal:
 
-2 - Para confirmar a instalação digite no terminal:
+$ cucumber --version
 
-rbenv
-Install Gems 
-1 - Digite no terminal os comandos abaixo:
-gem install bundler cucumber
-gem install pry 
+#Rspec
 
-Gem Report
-1 - Digite no terminal os comandos abaixo:
-gem install report_builder
+Digite no terminal os comandos abaixo:
+
+$ sudo apt-get update -y
+$ sudo apt-get install -y ruby-rspec
+
+Para confirmar a instalação digite no terminal:
+
+$rspec -v
+
+#Bundle
+
+Digite no terminal os comandos abaixo:
+
+$ sudo gem install bundler
+
+Para confirmar a instalação digite no terminal:
+
+$bundle -v
+
+#Rbenv
+
+Digite no terminal os comandos abaixo:
+
+$ sudo apt install rbenv
+$ rbenv rehash
+
+Para confirmar a instalação digite no terminal:
+
+$ rbenv
+
+#Install Gems 
+
+Digite no terminal os comandos abaixo:
+
+$ gem install bundler cucumber
+$ gem install pry 
+
+#Gem Report
+
+Digite no terminal os comandos abaixo:
+
+#gem install report_builder
