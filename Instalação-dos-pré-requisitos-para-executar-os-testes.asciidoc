@@ -23,14 +23,14 @@ $ ruby -v
 ----
 
 
-#Capybara
+# Capybara
 
 Digite no terminal os comandos abaixo:
 
 $ sudo apt-get update -y
 $ sudo apt-get install -y ruby-capybara
 
-#Cucumber
+# Cucumber
 
 Digite no terminal os comandos abaixo:
 
@@ -41,7 +41,7 @@ Para confirmar a instalação digite no terminal:
 
 $ cucumber --version
 
-#Rspec
+# Rspec
 
 Digite no terminal os comandos abaixo:
 
@@ -50,9 +50,9 @@ $ sudo apt-get install -y ruby-rspec
 
 Para confirmar a instalação digite no terminal:
 
-$rspec -v
+$ rspec -v
 
-#Bundle
+# Bundle
 
 Digite no terminal os comandos abaixo:
 
@@ -60,9 +60,9 @@ $ sudo gem install bundler
 
 Para confirmar a instalação digite no terminal:
 
-$bundle -v
+$ bundle -v
 
-#Rbenv
+# Rbenv
 
 Digite no terminal os comandos abaixo:
 
@@ -73,7 +73,7 @@ Para confirmar a instalação digite no terminal:
 
 $ rbenv
 
-#Install Gems 
+# Install Gems 
 
 Digite no terminal os comandos abaixo:
 
